@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madeira Roteiros - Preferências</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <h1>Madeira Roteiros - O seu Marketplace de Turismo</h1>
+        <div id="nav">
+            <a href="index.html">Início</a> 
+             
+             
+             
+            <a href="atividades.html">Roteiro</a>  <a href="reserva.html">Reserva</a>
+        </div>
+    </div>
+    <div class="preferencias-container">
+        <h2>O que procura na Madeira?</h2>
+        <p>Selecione os seus interesses para receber sugestões personalizadas.</p>
+        <form action="agencias.html" method="get">
+            <div class="interesses-grid">
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="natureza" id="natureza">
+                    <label for="natureza">Natureza e Trilhos</label>
+                </div>
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="praia" id="praia">
+                    <label for="praia">Praia e Sol</label>
+                </div>
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="cultura" id="cultura">
+                    <label for="cultura">Cultura e História</label>
+                </div>
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="gastronomia" id="gastronomia">
+                    <label for="gastronomia">Gastronomia e Vinhos</label>
+                </div>
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="aventura" id="aventura">
+                    <label for="aventura">Desportos e Aventura</label>
+                </div>
+                <div class="interesse-box" onclick="this.classList.toggle('selected')">
+                    <input type="checkbox" name="interesse" value="noite" id="noite">
+                    <label for="noite">Vida Noturna</label>
+                </div>
+            </div>
+	            <button type="button" onclick="window.location.href='datas.html'" style="background-color: #6c757d; margin-bottom: 10px;">Voltar para Datas</button>
+	            <button type="submit">Guardar Preferências e Continuar</button>
+        </form>
+    </div>
+    <div id="footer">
+        <p>&copy; 2026 Madeira Roteiros. Todos os direitos reservados.</p>
+    </div>
+</body>
+</html>
